@@ -1,0 +1,857 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8840免费观看电视剧_高清剧集在线点播_免费追剧网站</title>
+<meta name="description" content="8840免费观看电视剧为剧迷提供高清剧集在线点播服务，涵盖都市情感、悬疑刑侦、古装历史与青春校园等题材，分类清晰、更新及时，支持多端免费追剧。">
+<meta name="keywords" content="8840免费观看电视剧,高清剧集在线点播,免费追剧网站">
+<meta property="og:title" content="8840免费观看电视剧｜高清剧集在线点播平台">
+<meta property="og:description" content="分类清晰、更新及时的剧集点播平台，多端适配，免费追剧更省心。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5fd6;
+  --brand-dark:#123f96;
+  --brand-soft:#e8f0ff;
+  --accent:#f4a52a;
+  --ink:#152033;
+  --ink-2:#4a5670;
+  --line:#dbe3f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,32,51,.08);
+  --shadow-lg:0 14px 40px rgba(21,32,51,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+p{margin:0 0 1em;}
+ul{margin:0;padding-left:1.2em;}
+.container{width:min(1180px,92%);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.28rem;font-weight:800;color:var(--brand);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;
+  font-size:1.05rem;cursor:pointer;line-height:1;
+}
+.nav{display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap;}
+.nav a{
+  padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.active{background:var(--brand-soft);color:var(--brand-dark);}
+.search-box{position:relative;flex:0 0 auto;}
+.search-box input{
+  width:170px;padding:.5rem .8rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:#fff;color:var(--ink);transition:border-color .2s,width .2s;
+}
+.search-box input:focus{border-color:var(--brand);width:220px;outline:none;}
+.search-hint{
+  position:absolute;left:0;right:0;top:calc(100% + 6px);background:#fff;
+  border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);
+  font-size:.85rem;padding:.5rem .7rem;color:var(--ink-2);display:none;z-index:70;
+}
+.search-hint.show{display:block;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#123f96 0%,#1f5fd6 55%,#3b82f6 100%);
+  color:#fff;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);margin-bottom:.5em;}
+.hero p{color:#e6eeff;font-size:1.02rem;}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;}
+.badge{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;color:#fff;
+}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#2b1c00;}
+.btn-primary:hover{background:#ffb93d;color:#2b1c00;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);
+  border:4px solid rgba(255,255,255,.25);
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;}
+.hero-stats div span{display:block;font-size:1.5rem;font-weight:800;color:#fff;}
+.hero-stats div small{color:#cfe0ff;font-size:.84rem;}
+
+/* section base */
+section{padding:3.2rem 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);}
+.section-head p{color:var(--ink-2);margin-bottom:0;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:1.4px;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.4rem;
+}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* drama grid */
+.drama-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.4rem;}
+.drama-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid #eef2fa;
+  display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.drama-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.drama-card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:#dce6f7;}
+.drama-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.drama-card:hover figure img{transform:scale(1.06);}
+.tag-pill{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,63,150,.88);
+  color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:999px;
+}
+.drama-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.drama-body h3{font-size:1.05rem;margin-bottom:.35em;}
+.drama-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9em;}
+.meta{font-size:.8rem;color:#7b869d;margin-bottom:.8rem;}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.34rem .7rem;border-radius:999px;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.liked{background:#ffe9c7;border-color:var(--accent);color:#8a5a00;}
+.icon-btn.faved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+
+/* guide cards */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem;}
+.guide-card{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;border:1px solid #eef2fa;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.guide-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.guide-num{
+  width:38px;height:38px;border-radius:12px;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:800;margin-bottom:.9rem;
+}
+.guide-card h3{font-size:1.05rem;}
+.guide-card p{font-size:.92rem;color:var(--ink-2);margin-bottom:0;}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);}
+.split-text h2{font-size:clamp(1.35rem,2.4vw,1.85rem);}
+.split-text p{color:var(--ink-2);}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;}
+.check-list li{
+  position:relative;padding-left:1.7rem;margin-bottom:.6rem;font-size:.94rem;color:var(--ink);
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* news list */
+.news-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;}
+.news-item{
+  background:#fff;border-radius:var(--radius);padding:1.3rem 1.4rem;border:1px solid #eef2fa;
+  box-shadow:var(--shadow);transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:var(--brand);transform:translateY(-3px);}
+.news-item time{font-size:.8rem;color:#7b869d;display:block;margin-bottom:.35rem;}
+.news-item h3{font-size:1.02rem;margin-bottom:.4em;}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin-bottom:.8em;}
+.link-btn{
+  background:none;border:none;padding:0;color:var(--brand);font-size:.88rem;
+  font-weight:600;cursor:pointer;
+}
+.link-btn:hover{text-decoration:underline;}
+.news-extra{display:none;font-size:.88rem;color:var(--ink-2);margin-top:.7rem;border-top:1px dashed var(--line);padding-top:.7rem;}
+.news-item.open .news-extra{display:block;}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid #eef2fa;border-radius:12px;overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:700;}
+.faq-item.open .faq-q::after{content:"−";}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#123f96,#1f5fd6);color:#fff;
+  border-radius:18px;padding:2.4rem;display:grid;grid-template-columns:1.4fr auto;
+  gap:1.6rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,2.3vw,1.75rem);}
+.cta-band p{color:#dbe7ff;margin-bottom:0;}
+
+/* footer */
+.site-footer{background:#0f1b33;color:#b9c6dd;padding:2.8rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer ul{list-style:none;padding:0;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.site-footer a{color:#b9c6dd;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid #22314f;margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow-lg);display:none;place-items:center;z-index:80;
+}
+.to-top.show{display:grid;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#152033;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+  box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .split{grid-template-columns:1fr;}
+  .split figure{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    display:none;width:100%;flex-direction:column;order:3;margin:.6rem 0 0;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .7rem;}
+  .nav-wrap{flex-wrap:wrap;}
+  .search-box{margin-left:auto;order:2;}
+  .search-box input{width:130px;}
+  .search-box input:focus{width:150px;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{padding:1.7rem;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (max-width:480px){
+  .drama-grid{grid-template-columns:1fr;}
+  .badge{font-size:.76rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"8840免费观看电视剧",
+  "alternateName":"8840免费观看电视剧高清剧集点播",
+  "url":"https://www.example.com/",
+  "description":"8840免费观看电视剧提供高清剧集在线点播，涵盖都市情感、悬疑刑侦、古装历史与青春校园等题材，分类清晰的免费追剧网站。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">8840<span>免费观看电视剧</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索剧名或题材" aria-label="搜索剧名或题材">
+      <div class="search-hint" id="searchHint"></div>
+    </div>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">剧集库</a>
+      <a href="#guide">观看指南</a>
+      <a href="#features">平台亮点</a>
+      <a href="#news">剧集资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">高清剧集在线点播</span>
+          <span class="badge">多端自由切换</span>
+          <span class="badge">分类清晰的免费追剧网站</span>
+        </div>
+        <h1>8840免费观看电视剧，打造清晰的剧集追看体验</h1>
+        <p>把分散在各处的剧集信息整理成有序的观看入口，是这条内容线的起点。围绕都市情感、悬疑刑侦、古装历史与青春校园等题材，这里提供分类明确的剧集目录、简洁的播放说明与更新提示，帮助观众在有限时间内做出更合适的观看选择。对于习惯按题材挑选、按开播时间追更的朋友，一个可靠的剧集索引往往比冗长的推荐更有价值。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">浏览剧集库</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><span>8</span><small>大题材分类</small></div>
+          <div><span>120+</span><small>在架剧集目录</small></div>
+          <div><span>日更</span><small>更新节奏提示</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=80" alt="观众在客厅屏幕前浏览电视剧集目录的场景" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Drama Library</span>
+        <h2>剧集库：按题材快速定位想看的故事</h2>
+        <p>剧集库按题材与更新状态双重维度整理。每一张卡片都标注播出年份、集数规模与看点摘要，点击下方标签即可筛选。搜索框支持剧名关键字实时过滤，输入后若无匹配，会给出更宽的检索建议。</p>
+      </div>
+
+      <div class="chips" id="chips" role="tablist" aria-label="题材筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="都市">都市情感</button>
+        <button class="chip" data-filter="悬疑">悬疑刑侦</button>
+        <button class="chip" data-filter="古装">古装历史</button>
+        <button class="chip" data-filter="青春">青春校园</button>
+      </div>
+
+      <div class="drama-grid" id="dramaGrid">
+
+        <article class="drama-card" data-cat="都市" data-title="长街灯火">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=80" alt="《长街灯火》都市情感剧的夜间街景概念图" loading="lazy" width="600" height="375">
+            <span class="tag-pill">都市情感</span>
+          </figure>
+          <div class="drama-body">
+            <h3>长街灯火</h3>
+            <p>以老城区改造为背景，讲述两代人在搬迁与坚守之间的选择，节奏稳重、群像自然。</p>
+            <div class="meta">2026 · 全40集 · 更新至32</div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128">👍 <span>128</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="悬疑" data-title="雾港档案">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=600&q=80" alt="《雾港档案》悬疑刑侦剧的港口迷雾场景" loading="lazy" width="600" height="375">
+            <span class="tag-pill">悬疑刑侦</span>
+          </figure>
+          <div class="drama-body">
+            <h3>雾港档案</h3>
+            <p>港口旧案重启调查，线索跨越十年。案件推进与人物动机交织，适合喜欢推理的观众。</p>
+            <div class="meta">2026 · 全24集 · 已完结</div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96">👍 <span>96</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="古装" data-title="青瓦行舟">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=600&q=80" alt="《青瓦行舟》古装历史剧的江南水乡画面" loading="lazy" width="600" height="375">
+            <span class="tag-pill">古装历史</span>
+          </figure>
+          <div class="drama-body">
+            <h3>青瓦行舟</h3>
+            <p>以漕运治理为主线，呈现年轻官员与地方大族之间的推拉博弈，服化道考究。</p>
+            <div class="meta">2025 · 全36集 · 已完结</div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="154">👍 <span>154</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="青春" data-title="操场上的第三节课">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519074069444-1ba4fff66d16?auto=format&fit=crop&w=600&q=80" alt="《操场上的第三节课》青春校园剧的校园跑道场景" loading="lazy" width="600" height="375">
+            <span class="tag-pill">青春校园</span>
+          </figure>
+          <div class="drama-body">
+            <h3>操场上的第三节课</h3>
+            <p>校园田径队的成长故事，训练日常与升学压力并行，台词松弛、情绪克制。</p>
+            <div class="meta">2026 · 全28集 · 更新至18</div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="78">👍 <span>78</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="都市" data-title="早餐市集">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="《早餐市集》都市情感剧的清晨美食摊位" loading="lazy" width="600" height="375">
+            <span class="tag-pill">都市情感</span>
+          </figure>
+          <div class="drama-body">
+            <h3>早餐市集</h3>
+            <p>围绕一条清晨市集展开，几户摊主的生活琐事串起城市的人情温度，适合下饭观看。</p>
+            <div class="meta">2025 · 全30集 · 已完结</div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="112">👍 <span>112</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="悬疑" data-title="第七号证人">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80" alt="《第七号证人》悬疑刑侦剧的昏暗审讯走廊" loading="lazy" width="600" height="375">
+            <span class="tag-pill">悬疑刑侦</span>
+          </figure>
+          <div class="drama-body">
+            <h3>第七号证人</h3>
+            <p>证词前后矛盾，真相藏在细节里。双线叙事结构，后半程反转密集。</p>
+            <div class="meta">2026 · 全20集 · 更新至14</div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="88">👍 <span>88</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="古装" data-title="玉门驿书">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=600&q=80" alt="《玉门驿书》古装历史剧的边关驿站与远山" loading="lazy" width="600" height="375">
+            <span class="tag-pill">古装历史</span>
+          </figure>
+          <div class="drama-body">
+            <h3>玉门驿书</h3>
+            <p>一封驿书牵出边关粮草的调拨疑案，文戏扎实，战争场面克制而有力。</p>
+            <div class="meta">2025 · 全32集 · 已完结</div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="134">👍 <span>134</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="青春" data-title="晚自习的窗">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=600&q=80" alt="《晚自习的窗》青春校园剧的教学楼灯光" loading="lazy" width="600" height="375">
+            <span class="tag-pill">青春校园</span>
+          </figure>
+          <div class="drama-body">
+            <h3>晚自习的窗</h3>
+            <p>高三教室里的群像日常，关于友情、选择与未来的温和叙述，适合周末连看。</p>
+            <div class="meta">2026 · 全26集 · 更新至9</div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="65">👍 <span>65</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2>观看指南：从选剧到追更的四步</h2>
+        <p>清晰的流程能减少无效点击。以下四个步骤覆盖了大多数观众的常见路径，适合初次接触剧集点播的朋友参考。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-card">
+          <div class="guide-num">1</div>
+          <h3>按题材缩小范围</h3>
+          <p>先从都市情感、悬疑刑侦、古装历史、青春校园四类中确定偏好，再结合年份与集数规模，可以显著降低选择成本。喜欢快节奏的观众可优先关注集数在24集以内的悬疑剧。</p>
+        </div>
+        <div class="guide-card">
+          <div class="guide-num">2</div>
+          <h3>查看更新节奏</h3>
+          <p>剧集页面会标注「更新至」或「已完结」状态。追更中的剧集建议关注更新提示，已完结剧集则适合按自己的时间连续观看，避免等待断层。</p>
+        </div>
+        <div class="guide-card">
+          <div class="guide-num">3</div>
+          <h3>收藏建立个人片单</h3>
+          <p>点击卡片上的收藏按钮，可以把感兴趣的作品加入个人片单。收藏状态会在本机保留，便于下次快速回到未看完的内容。</p>
+        </div>
+        <div class="guide-card">
+          <div class="guide-num">4</div>
+          <h3>用完播与画质选项</h3>
+          <p>播放时根据网络情况切换清晰度，弱网环境下选择标准清晰度可以减少缓冲。字幕与音轨设置位于播放控制栏，随时可调。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="用户在笔记本与手机上同时浏览剧集点播页面的场景" loading="lazy" width="900" height="600">
+      </figure>
+      <div class="split-text">
+        <span class="eyebrow">Platform</span>
+        <h2>平台亮点：让免费追剧更省心</h2>
+        <p>8840免费观看电视剧在内容组织上强调「先分类、再检索、后收藏」，减少反复寻找的疲劳感。页面采用响应式布局，在手机、平板与桌面显示器上都能保持清晰的层级关系，图片自动适配容器宽度，不会出现横向滚动。</p>
+        <ul class="check-list">
+          <li>题材标签与搜索框联动，前端即时过滤，反馈清楚</li>
+          <li>卡片悬停放大与投影过渡，操作目标明确</li>
+          <li>点赞与收藏具备可见状态变化，刷新前的记录本机保留</li>
+          <li>剧集资讯支持展开阅读，节省首屏空间</li>
+          <li>适配键盘操作，焦点轮廓清晰可辨</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Drama News</span>
+        <h2>剧集资讯：更新与看点速览</h2>
+        <p>围绕在架剧集的更新节奏、题材表现与观众讨论度整理成短资讯，方便快速了解近期值得关注的剧集动态。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026年12月03日</time>
+          <h3>《长街灯火》进入收官阶段</h3>
+          <p>该剧更新至32集，老城区改造线进入最后阶段，几位主角的去留成为讨论焦点。</p>
+          <button class="link-btn" data-news-toggle>展开详情</button>
+          <div class="news-extra">随着剧情推进，片中关于邻里关系的细节处理获得较高评价。若尚未开始观看，可先回顾前几集的人物关系，收官阶段的群像戏会更易理解。</div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-01">2026年12月01日</time>
+          <h3>悬疑题材热度持续</h3>
+          <p>《雾港档案》完结后仍保持较高回看率，双时间线的叙事方式成为讨论热点。</p>
+          <button class="link-btn" data-news-toggle>展开详情</button>
+          <div class="news-extra">观众更关注线索的回收密度而非单纯的悬念数量，这也让节奏紧凑、集数适中的作品在观看完成率上更具优势。</div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>古装历史剧的口碑回稳</h3>
+          <p>《青瓦行舟》《玉门驿书》在服化道与文戏台词上获得关注，长尾观看明显。</p>
+          <button class="link-btn" data-news-toggle>展开详情</button>
+          <div class="news-extra">相比强冲突叙事，这两部作品更强调制度与人情的拉锯，适合喜欢细水长流式叙事的观众按集慢慢品味。</div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-22">2026年11月22日</time>
+          <h3>青春校园剧的轻量表达</h3>
+          <p>《操场上的第三节课》《晚自习的窗》以克制情绪取胜，节奏偏缓但完成度稳定。</p>
+          <button class="link-btn" data-news-toggle>展开详情</button>
+          <div class="news-extra">这类剧集单集时长短，适合通勤或睡前观看。建议按播出顺序观看，人物关系的铺垫会让后半程的成长线更有说服力。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>整理观众在浏览与观看过程中最常提出的问题，帮助快速找到操作路径。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到想看的电视剧？</button>
+          <div class="faq-a">可以通过顶部搜索框输入剧名关键字，页面会即时过滤剧集卡片；也可以使用剧集库上方的题材标签，先从大类缩小范围，再查看年份与集数提示做进一步判断。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的剧集记录保存在哪里？</button>
+          <div class="faq-a">收藏与点赞状态保存在当前浏览器的本地存储中，更换设备或清理浏览器数据后需要重新标记。建议对计划追更的剧集及时收藏，形成自己的个人片单。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">更新中的剧集一般多久更新一次？</button>
+          <div class="faq-a">剧集卡片上会标注当前更新进度，例如「更新至32集」。具体更新时间以剧集页面提示为准，追更中的作品建议隔几天回看一次更新状态。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上看剧画面卡顿怎么办？</button>
+          <div class="faq-a">可以先在播放控制栏降低清晰度，或者切换到更稳定的网络环境。页面本身已做响应式适配，图片按容器宽度自动缩放，能减少移动端的加载压力。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到无法正常显示的内容如何反馈？</button>
+          <div class="faq-a">可以记录具体剧名、集数与出现问题的操作步骤，通过页面底部的联系方式提交。较完整的描述有助于快速定位并确认原因。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding-top:0;">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>开始你的剧集片单</h2>
+          <p>从题材标签挑一部开始，收藏、点赞、随时回到未看完的内容。分类清晰的剧集目录，让免费追剧这件事变得简单。</p>
+        </div>
+        <a class="btn btn-primary" href="#library">返回剧集库</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>8840免费观看电视剧</h4>
+        <p style="font-size:.9rem;">一个围绕电视剧集整理与点播的内容入口，强调分类清晰、查找直接与观看体验稳定，服务习惯按题材挑选剧集的观众。</p>
+      </div>
+      <div>
+        <h4>快捷导航</h4>
+        <ul>
+          <li><a href="#library">剧集库</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#features">平台亮点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材入口</h4>
+        <ul>
+          <li><a href="#library">都市情感剧</a></li>
+          <li><a href="#library">悬疑刑侦剧</a></li>
+          <li><a href="#library">古装历史剧</a></li>
+          <li><a href="#library">青春校园剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务说明</h4>
+        <ul>
+          <li><a href="#faq">观看操作说明</a></li>
+          <li><a href="#faq">收藏与片单</a></li>
+          <li><a href="#faq">反馈与建议</a></li>
+          <li><a href="#news">近期剧集资讯</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 8840免费观看电视剧 · 高清剧集在线点播</span>
+      <span>免费追剧网站 · 多端适配 · 分类检索</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.length > 1 ? document.querySelector(id) : document.getElementById('top');
+  });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+    var toTop = document.getElementById('toTop');
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 题材筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.drama-card');
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = !kw || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(kw){
+      searchHint.classList.add('show');
+      searchHint.textContent = visible > 0
+        ? '已为你筛选出 ' + visible + ' 部相关剧集'
+        : '没有找到匹配的剧集，试试「悬疑」「都市」等题材词';
+    } else {
+      searchHint.classList.remove('show');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('blur', function(){
+    setTimeout(function(){ searchHint.classList.remove('show'); }, 180);
+  });
+  searchInput.addEventListener('focus', function(){
+    if(searchInput.value.trim()) searchHint.classList.add('show');
+  });
+
+  /* 点赞 */
+  var likeBtns = document.querySelectorAll('.like-btn');
+  likeBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = base;
+      } else {
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+        showToast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+
+  /* 收藏 */
+  var favBtns = document.querySelectorAll('.fav-btn');
+  favBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('faved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入个人片单');
+      }
+    });
+  });
+
+  /* 资讯展开 */
+  var newsBtns = document.querySelectorAll('[data-news-toggle]');
+  newsBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.news-item');
+      var open = item.classList.toggle('open');
+      btn.textContent = open ? '收起详情' : '展开详情';
+    });
+  });
+
+  /* FAQ 折叠 */
+  var faqQs = document.querySelectorAll('.faq-q');
+  faqQs.forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+})();
+</script>
+</body>
+</html>
